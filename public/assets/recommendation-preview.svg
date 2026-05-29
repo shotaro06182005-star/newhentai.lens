@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Video preview placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff3d9a"/>
+      <stop offset="0.52" stop-color="#6d28d9"/>
+      <stop offset="1" stop-color="#16091b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="48%" r="42%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="40" y="40" width="1200" height="640" rx="34" fill="#100814" opacity="0.32" stroke="#ffffff" stroke-opacity="0.24"/>
+  <circle cx="640" cy="360" r="250" fill="url(#glow)"/>
+  <path d="M570 255 L570 465 L750 360 Z" fill="#fff7fb" opacity="0.92"/>
+  <text x="640" y="560" text-anchor="middle" fill="#fff7fb" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800">Preview</text>
+</svg>

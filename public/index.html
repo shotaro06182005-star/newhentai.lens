@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hentai Lens</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="app-header">
+        <a class="brand" href="#search" aria-label="Hentai Lens home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Hentai Lens</span>
+        </a>
+
+        <div class="user-bar" hidden>
+          <span class="user-name" data-user-name></span>
+          <button class="button button-ghost" type="button" data-logout-button>Logout</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="login-view hero-band" data-view="login">
+          <div class="hero-copy">
+            <p class="eyebrow">Members Only</p>
+            <h1>Hentai lens</h1>
+            <p class="lead">
+              hentai lensは、あなたがSNS上で見つけた画像から動画を特定するように見せる、画像検索デモツールです。
+            </p>
+            <p class="demo-disclaimer">
+              デモ機能のため、実際の画像照合・画像認識・類似画像検索は行いません。
+            </p>
+            <div class="login-actions">
+              <button class="button button-primary" type="button" data-login-button>
+                Demo Login
+              </button>
+              <p class="fine-print">このデモログインではパスワードを保存しません。</p>
+            </div>
+            <p class="form-error" data-login-error role="alert" hidden></p>
+          </div>
+
+          <div class="glass-panel login-panel" aria-label="Demo notice">
+            <h2>Login Required</h2>
+            <p>
+              現在の認証方式は demo です。ログインすると Hentai lens 検索を開始できます。
+            </p>
+            <p class="notice">
+              実際の画像照合は行わず、候補からランダムにおすすめを表示します。
+            </p>
+          </div>
+        </section>
+
+        <section class="app-view" data-view="app" hidden>
+          <section id="search" class="content-section search-section">
+            <div class="section-heading">
+              <p class="eyebrow">Search</p>
+              <h1>Hentai lens</h1>
+              <p>
+                hentai lensは、あなたがSNS上で見つけた画像から動画を特定するように見せる、画像検索デモツールです。
+              </p>
+              <p class="demo-disclaimer">
+                デモ機能のため、実際の画像照合・画像認識・類似画像検索は行いません。
+              </p>
+            </div>
+
+            <div class="workspace-grid">
+              <div class="glass-panel upload-card">
+                <label class="upload-zone" data-upload-zone>
+                  <input type="file" accept="image/*" data-file-input>
+                  <span class="upload-icon" aria-hidden="true"></span>
+                  <span class="upload-title">動画サムネイルを選択</span>
+                  <span class="upload-copy">PNG, JPG, WebP などの image/*、8MB 以下</span>
+                </label>
+
+                <div class="selected-file" data-selected-file hidden>
+                  <img class="preview-image" data-preview-image alt="選択画像のプレビュー">
+                  <div class="file-meta">
+                    <strong data-file-name></strong>
+                    <span data-file-size></span>
+                  </div>
+                  <div class="upload-actions">
+                    <button class="button button-secondary" type="button" data-change-image-button>
+                      別の画像を選択
+                    </button>
+                    <button class="button button-primary" type="button" data-search-button>
+                      画像から動画を特定する
+                    </button>
+                  </div>
+                </div>
+
+                <p class="form-error" data-form-error role="alert" hidden></p>
+              </div>
+            </div>
+          </section>
+
+          <section class="content-section result-section" data-result-section>
+            <div class="result-layout">
+              <div class="glass-panel result-panel">
+                <div class="idle-state" data-idle-state>
+                  <p class="eyebrow">Recommend</p>
+                  <h2>あなたの画像から動画を特定</h2>
+                  <p>動画サムネイルをアップロードすることで、動画の特定を開始します。</p>
+                  <p class="demo-disclaimer compact">
+                    画像照合は行わず、候補からランダムに表示します。
+                  </p>
+                </div>
+
+                <div class="loading-state" data-loading-state hidden>
+                  <div class="scan-orbit" aria-hidden="true"></div>
+                  <p>アップロード画像から動画を特定しています</p>
+                </div>
+
+                <div class="recommendation-state" data-recommendation-state hidden>
+                  <p class="failure-message" data-failure-message>画像から該当コンテンツを検出できませんでした</p>
+                  <h2>画像から検出した要素からおすすめの動画を表示します。</h2>
+                  <article class="recommendation-card" data-recommendation-card></article>
+                </div>
+              </div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "name": "hentai-lens",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo image-search-style external video recommendation app that does not perform real image matching.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "db:schema": "cat supabase/schema.sql",
+    "vercel-build": "echo \"No build step required\"",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "express",
+    "supabase",
+    "demo",
+    "recommendations"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {}
+}

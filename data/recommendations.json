@@ -1,0 +1,32 @@
+[
+  {
+    "id": "rec-001",
+    "title": "おすすめ動画 01",
+    "category": "External Video",
+    "description": "外部サイトへ遷移するデモ用のおすすめ候補です。",
+    "targetUrl": "https://hentai-fans.com/",
+    "previewImageUrl": "/assets/recommendation-preview.svg",
+    "sourceSite": "hentai-fans.com",
+    "disclaimer": "画像照合ではなく、登録済みリンクからランダムに表示されています。"
+  },
+  {
+    "id": "rec-002",
+    "title": "おすすめ動画 02",
+    "category": "External Video",
+    "description": "外部サイトへ遷移するデモ用のおすすめ候補です。",
+    "targetUrl": "https://hentai-fans.com/",
+    "previewImageUrl": "/assets/recommendation-preview.svg",
+    "sourceSite": "hentai-fans.com",
+    "disclaimer": "画像照合ではなく、登録済みリンクからランダムに表示されています。"
+  },
+  {
+    "id": "rec-003",
+    "title": "おすすめ動画 03",
+    "category": "External Video",
+    "description": "外部サイトへ遷移するデモ用のおすすめ候補です。",
+    "targetUrl": "https://hentai-fans.com/",
+    "previewImageUrl": "/assets/recommendation-preview.svg",
+    "sourceSite": "hentai-fans.com",
+    "disclaimer": "画像照合ではなく、登録済みリンクからランダムに表示されています。"
+  }
+]
